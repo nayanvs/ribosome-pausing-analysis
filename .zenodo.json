@@ -1,0 +1,33 @@
+{
+  "description": "Comprehensive R pipeline for analyzing ribosome pausing dynamics at codon-specific sites in ribosome profiling (Ribo-seq) data. Implements E-P-A site (Exit-Peptidyl-Aminoacyl) filtering with Method 3 stop codon handling and amino acid-specific RPM-weighted statistics.",
+  "title": "Ribosome Pausing Analysis: E-P-A Site Filtering and Codon Binning Pipeline",
+  "creators": [
+    {
+      "affiliation": "Research Institute",
+      "name": "Nayan"
+    }
+  ],
+  "contributors": [],
+  "keywords": [
+    "ribosome-profiling",
+    "ribo-seq",
+    "ribosome-pausing",
+    "translation",
+    "codon-analysis",
+    "bioinformatics",
+    "genomics",
+    "systems-biology"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/nayan-research/ribosome-pausing-analysis",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ],
+  "version": "2.0.0",
+  "language": "eng",
+  "license": "MIT",
+  "grants": [],
+  "upload_type": "software"
+}

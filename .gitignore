@@ -1,0 +1,86 @@
+# Git ignore patterns for R projects
+
+# History files
+.Rhistory
+.Rapp.history
+
+# Session Data files
+.RData
+.RDataTmp
+
+# User-specific files
+.Ruserdata
+
+# Example code in package build process
+*-Ex.R
+
+# Output files from R CMD build
+/*.tar.gz
+
+# Output files from R CMD check
+/*.Rcheck/
+
+# RStudio files
+.Rproj.user/
+.Rproj.user
+*.Rproj
+
+# knitr and R markdown
+*.knit.md
+*.utf8.md
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Output directories
+outputs/
+results/
+Plots/
+figures/
+logs/
+
+# Large data files
+*.RData
+*.Rdata
+*.rda
+*.rdata
+*.feather
+*.parquet
+*.hdf5
+*.h5
+
+# TSV/CSV intermediate files
+*.txt
+!README.txt
+*_temp.txt
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+.Thumbs.db
+
+# macOS specific
+.AppleDouble
+.LSOverride
+
+# Environment files
+.env
+.env.local
+
+# Package files
+*.pdf
+*.html
+*.nb.html
+
+# Backup files
+*.bak
+*~
